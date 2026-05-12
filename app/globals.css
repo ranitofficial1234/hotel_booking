@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --airbnb-red: #FF385C;
+  --airbnb-dark-red: #E31C5F;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Circular", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 3px;
+}
+
+btn-airbnb {
+  @apply bg-gradient-to-r from-[#E61E4D] via-[#E31C5F] to-[#D70466] text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90 transition-all;
+}
+
+.listing-card:hover .card-image {
+  transform: scale(1.03);
+}
